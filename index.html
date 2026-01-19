@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=New+Rocker&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            margin-block-start: 0;
+            margin-block-end: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 1400px;
+            height: 1000px;
+            background-color: aquamarine;
+            display: grid;
+           grid-template-columns: 1fr 1fr 1fr;
+           grid-template-rows: 1fr 1fr 1fr;
+           grid-template-areas: "top top top"  
+                                "left mid right";
+           justify-items: center;
+           align-items: center;                        
+       }
+
+       .box1 {
+        grid-area: top;
+       }
+    
+        .logo {
+            width: 1000px;
+            height: 200px;
+            object-fit: contain;
+        }
+
+        .gif {
+            width: 300px;
+            height: 150px;
+            background-color: rgb(216, 235, 216);
+            border: 5px groove rgb(90, 70, 70);
+            object-fit: contain;
+        }
+
+        .gen {
+            width: 300px;
+            height: 150px;
+            background-color: rgb(216, 235, 216);
+            border: 5px groove lavender;
+            object-fit: contain;
+        }
+        
+        .name1{
+            font-family: "New Rocker";
+            color: gold;
+            font-size: 30px;
+            display: inline;
+        }
+
+        .name2{
+            font-family: "Metal Mania";
+            color: #f70101;
+            font-size: 30px;
+            display: inline;
+        }
+
+        .box2{
+            grid-area: left;
+            border: 5px groove rgb(90, 70, 70); 
+            width: 400px;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-image: linear-gradient(to top right, orange, red 10%, orange);
+        }
+
+        .box3 {
+            grid-area: mid;
+        }
+
+
+        .skill {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 5px groove  rgb(75, 35, 35);
+            background-color: rgb(216, 235, 216);
+            width: 300px;
+            height: 250px;
+            gap: 10px;
+            font-weight: bold;
+        }
+        
+        .moveset {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            grid-template-areas: "i1 i1"
+                                 "i2 i3";
+            width: 200px;
+            font-size: 15px;
+            border: 2px solid rgb(75, 35, 35);
+            border-radius: 30px;
+            padding: 5px 5px;
+            padding-left: 30px;
+            color: rgb(12, 12, 12);           
+        }
+
+        .elem1 {
+            background-color: rgb(224, 101, 101);
+            text-align: center;
+            width: 45px;
+            border: 1px solid;
+            border-radius: 30px;           
+        }
+
+        .elem2 {
+            background-color: rgb(203, 203, 235);
+            text-align: center;
+            width: 55px;
+            border: 1px solid;
+            border-radius: 30px;           
+        }
+
+        .elem3 {
+            background-color: violet;
+            text-align: center;
+            width: 80px;
+            border: 1px solid;
+            border-radius: 30px;           
+        }
+        
+        .elem4 {
+            background-color: rgb(194, 132, 132);
+            text-align: center;
+            width: 80px;
+            border: 1px solid;
+            border-radius: 30px;           
+        }
+        
+        .vs {
+            width: 200px;
+        }
+
+        .box4{
+            grid-area: right;
+            border: 5px groove lavender;
+            width: 400px;
+            height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-image: linear-gradient(to top right, purple, black, purple )
+        }    
+
+        .moveset1{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            grid-template-areas: "a1 a1"
+                                 "a2 a3";
+            width: 200px;
+            font-size: 15px;
+            border: 2px solid rgb(75, 35, 35);
+            border-radius: 30px;
+            padding: 5px 5px;
+            padding-left: 30px;
+            color: rgb(12, 12, 12); 
+        }
+
+        .elem5 {
+           background-color: rgb(201, 53, 201);
+           text-align: center;
+           width: 80px;
+           border: 1px solid;
+           border-radius: 30px; 
+        }
+
+        .elem6 {
+           background-color: rgb(231, 116, 231);
+           text-align: center;
+           width: 80px;
+           border: 1px solid;
+           border-radius: 30px; 
+        }
+
+        .elem7 {
+           background-color: rgb(201, 53, 201);
+           text-align: center;
+           width: 80px;
+           border: 1px solid;
+           border-radius: 30px; 
+        }
+
+        .elem8 {
+           background-color: rgb(201, 53, 201);
+           text-align: center;
+           width: 80px;
+           border: 1px solid;
+           border-radius: 30px; 
+        }
+
+        .skill2{            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 5px groove  lavender;
+            background-color: rgb(216, 235, 216);
+            width: 300px;
+            height: 250px;
+            gap: 10px;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 1000px) {
+      .container {
+        height: 100%;
+        background-color: rgb(24, 23, 22);
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">
+            <img class="logo" src="./ASSESTS/logo.png">
+        </div>
+        
+        <div class="box2">
+            <div><img class="gif" src="./ASSESTS/Charizard.gif"></div>
+            <div><p class="name1">CHARIZARD</p></div>
+            <div class="skill">
+                <div class="moveset">
+                    <div style="grid-area:i1;">Flame Thrower</div>
+                    <div class="elem1" style="grid-area:i2;">FIRE</div>
+                    <div style="grid-area:i3;">PP 15/15</div>
+                </div>
+                <div class="moveset">
+                    <div style="grid-area:i1;">Fly</div>
+                    <div class="elem2" style="grid-area:i2;">Flying</div>
+                    <div style="grid-area:i3;">PP 15/15</div>
+                </div>
+                <div class="moveset">
+                    <div style="grid-area:i1;">Dragon Claw</div>
+                    <div class="elem3" style="grid-area:i2;">DRAGON</div>
+                    <div style="grid-area:i3;">PP 15/15</div>
+                </div>
+                <div class="moveset">
+                    <div style="grid-area:i1;">Earthquake</div>
+                    <div class="elem4" style="grid-area:i2;">GROUND</div>
+                    <div style="grid-area:i3;">PP 10/10</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="box3">
+            <img class="vs" src="./ASSESTS/VS.png">
+        </div>
+
+        <div class="box4">
+            <div><img class="gen" src="ASSESTS/gengar.webp"></div>
+            <div><p class="name2">GENGAR</p></div>
+            <div class="skill2">
+                <div class="moveset1">
+                    <div style="grid-area:a1;">Shadow Ball</div>
+                    <div class="elem5" style="grid-area:a2;">GHOST</div>
+                    <div style="grid-area:a3;">PP 15/15</div>
+                </div>
+                <div class="moveset1">
+                    <div style="grid-area:a1;">Sludge Wave</div>
+                    <div class="elem6" style="grid-area:a2;">POISON</div>
+                    <div style="grid-area:a3;">PP 10/10</div>
+                </div>
+                <div class="moveset1">
+                    <div style="grid-area:a1;">Confuse Ray</div>
+                    <div class="elem7" style="grid-area:a2;">GHOST</div>
+                    <div style="grid-area:a3;">PP 10/10</div>
+                </div>
+                <div class="moveset1">
+                    <div style="grid-area:a1;">Astonish</div>
+                    <div class="elem8" style="grid-area:a2;">GHOST</div>
+                    <div style="grid-area:a3;">PP 15/15</div>
+                </div>
+            </div>
+        </div>
+    </div>    
+</body>
+</html>
